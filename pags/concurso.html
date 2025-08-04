@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Style.css">
+    <link rel="icon" href="../logo.png">
+    <title>Pagina Principal</title>
+</head>
+
+<body>
+    <header class="head">
+        <img src="../src/img/head1.png" alt="banner" style="float:left">
+        <img src="../src/img/head2.png" alt="banner" style="float:right">
+        <a href="../index.html">
+            <pre>FILMANIATICS</pre>
+        </a>
+    </header>
+    <nav class="navegacion">
+        <ul class="menu">
+            <li>
+                <p>Cartelera</p>
+                <ul class="submenu">
+                    <li><a href="peliculas.html">Películas</a></li>
+                    <li><a href="indie.html">Sábados Indies</a></li>
+                    <li><a href="classic.html">Domingos Clásicos</a></li>
+                </ul>
+            </li>
+            <li>
+                <p>Artículos</p>
+                <ul class="submenu">
+                    <li><a href="criticas.html">Críticas</a></li>
+                    <li><a href="curiosidades.html">Curiosidades</a></li>
+                    <li><a href="directores.html">Directores</a></li>
+                    <li><a href="actores.html">Actores</a></li>
+                </ul>
+            </li>
+            <li>
+                <p>Eventos</p>
+                <ul class="submenu">
+                    <li><a href="sorteo.html">Sorteo</a></li>
+                    <li><a href="concurso.html">Concurso de cortos</a></li>
+                    <li><a href="otroseventos.html">Otros eventos</a></li>
+                </ul>
+            </li>
+            <li>
+                <p>Ayuda</p>
+                <ul class="submenu">
+                    <li><a href="quienessomos.html">¿Quienes somos?</a></li>
+                    <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </li>
+            <li><a href="login.html">Log in</a></li>
+        </ul>
+    </nav>
+    <section class="contenido">
+        <article class="art17">
+            <h2>Concurso de Cortos IX</h2>
+            <img src="../src/img/concurso/cortos.jpg" alt="img">
+            <p>El concurso, en su noveno año de vida, continúa con la finalidad de ofrecer a los jóvenes la
+                oportunidad de exhibir su capacidad artística, su talento y creatividad en el ámbito audiovisual.
+            </p>
+            <p>Los cortometrajes presentados podrán estar grabados con cualquier dispositivo de grabación: cámara de
+                teléfono móvil, cámara fotográfica digital, cámara de acción, tablet, videocámara etc, pudiendo luego,
+                si se desea, editarse con herramientas externas.
+            </p>
+            <p>
+                Los cortos deberán ser originales, y no podrán haber sido premiados en convocatorias anteriores de este
+                concurso. Cada cortometraje presentado a concurso deberá tener título. En el caso de que el corto no
+                esté grabado en castellano deberá estar subtitulado en este idioma.
+            </p>
+            <p>
+                Deberán tener una duración máxima de 2 minutos, incluidos los títulos de crédito si los hubiere, y
+                grabados en la máxima resolución y calidad posibles. Los formatos de archivo puede ser MOV, MPEG4, AVI,
+                WMV, MPEGPS, FLV, 3GPP, WebM.
+            </p>
+            <form class="registro">
+                <div class="formcampos">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" name="nombre" id="nombre" required>
+                    <br/>
+                    <label for="apellidos">Apellidos:</label>
+                    <input type="text" name="apellidos" id="apellidos" required>
+                    <br/>
+                    <label for="user">Usuario:</label>
+                    <input type="text" name="user" id="user" required>
+                    <br/>
+                    <label for="titulocorto">Titulo del corto:</label>
+                    <input type="text" name="titulocorto" id="titulocorto" required>
+                    <br/>
+                    <label for="generocorto">Genero:</label>
+                    <input type="text" name="generocorto" id="generocorto" required>
+                </div>
+                <label for="subirarchivo">Subir archivo:</label>
+                <input type="file" name="subirarchivo" id="subirarchivo">
+                <article class="formbuttons" action="">
+                    <button type="submit" class="disabled" id="2"><b>Enviar participacion</b></button>
+                </article>
+            </form>
+        </article>
+    </section>
+    <br>
+    <footer class="foot">
+        <img src="../src/img/foot.png" alt="banner">
+    </footer>
+</body>
+
+</html>

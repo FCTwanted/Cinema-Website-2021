@@ -1,0 +1,1000 @@
+  body {
+      background-color: rgb(20, 20, 20);
+  }
+
+
+
+
+
+/*__________CABECERA__________*/
+  .head > a {
+      text-decoration: none;
+  }
+
+  .head > a > pre {
+      font-family: BloodFont;
+      font-size: 100px;
+      color:rgb(200, 25, 25);
+      text-align: center;
+      margin-top:50px;
+      text-shadow: 0px 15px 15px rgba(0, 0, 0, 0.9);
+  }
+  .head > a > pre:hover {
+    color:rgb(245, 46, 46);
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+    transition: transform .7s;
+  }
+
+/*_Fuente personalizada_*/
+  @font-face {
+    font-family: "BloodFont";
+    src: url("src/font/terror.ttf");
+  }
+
+  .head > img {
+      height: 200px;
+      margin-top:-50px;
+      margin-left:-8px;
+      margin-right:-8px;
+  }
+
+
+
+
+
+/*__________MENU__________*/
+  .navegacion {
+    text-align: center;
+    width: auto;
+    margin:20px;
+    border-radius: 15px;
+  }
+  
+  .navegacion ul {
+    list-style: none;
+    z-index: 2;
+  }
+  
+  .navegacion > ul > li {
+    font-size: 20px;
+    justify-content: center;
+    padding: 2px;
+    margin:10px;
+    margin-inline: 15px;
+    position: relative;
+    display: inline-block;
+    background-color: rgb(200, 20, 20);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.9);
+    border-radius: 15px;
+  }
+  
+  .menu > li > p {
+    font-family: "arial";
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    text-shadow: 0px 2px 5px rgba(0, 0, 0, 0.9);
+    padding: 0px 40px;
+    display: block;
+  }
+  
+  .menu > li > a {
+    font-family: "arial";
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    text-shadow: 0px 2px 5px rgba(0, 0, 0, 0.9);
+    padding: 20px 40px;
+    display: block;
+  }
+  
+  .menu > li > a:hover {
+    background-color: rgb(245, 46, 46);
+    border-radius: 15px;
+    transition:all .3s;
+  }
+
+
+
+
+
+/*__________SUBMENU__________*/
+  .submenu {
+    width: 100%;
+    position: absolute;
+    background-color: rgb(200, 20, 20);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.9);
+    border-radius: 15px;
+    transition: opacity .5s;
+    opacity: 0;
+    visibility: hidden;
+  }
+  .submenu li {
+    font-size: 20px;
+    margin-left:-40px;
+  }
+  
+  .submenu li a {
+    font-family: "arial";
+    text-align: center;
+    text-decoration: none;
+    color: #fff;
+    text-shadow: 0px 2px 5px rgba(0, 0, 0, 0.9);
+    padding: 15px;
+    display: block;
+  }
+  
+  .menu li:hover .submenu {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .submenu > li > a:hover {
+    background-color: rgb(245, 46, 46);
+    border-radius: 15px;
+  }
+
+
+
+/*__________PIE__________*/
+  .foot img{
+      width:100.5%;
+      margin-bottom: -10px;
+      margin-left:-5px;
+      margin-right:-5px;
+  }
+
+
+
+
+
+/*__________SECTION__________*/
+  .contenido {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: center;
+    margin-top: 50px;
+    padding: 20;
+    gap:50px;
+  }
+  .contenido2 {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    margin-top: 50px;
+    padding: 20;
+    gap:20px;
+  }
+  .contenido3 {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap:20px;
+  }
+  .contenido4 {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  .contenido5{
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    margin-top: 50px;
+    padding: 20;
+    gap:50px;
+  }
+
+  .art1 {
+    grid-column: 1 / 3;
+    border-radius: 20px;
+  }
+
+  .art2 {
+    padding: 20px;
+    grid-column: 3 / 4;
+    background-color: rgb(200, 20, 20);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.75);
+    border-radius: 20px;
+  }
+
+  .art3 {
+    padding: 30px;
+    grid-column: 1 / 4;
+    background-color: rgb(200, 20, 20);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.75);
+    border-radius: 20px;
+  }
+
+  .art4 {
+    display: flex;
+    flex-flow: wrap;
+    justify-content: center;
+    margin-left: 125px;
+    margin-right: 125px;
+    grid-column: 1 / 4;
+  }
+
+  .art5 {
+    margin-left: 125px;
+    padding: 10px;
+    background-color: rgb(200, 20, 20);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.75);
+    border-radius: 20px;
+  }
+
+  .art6 {
+    margin-left: 125px;
+    margin-right: 125px;
+    grid-column: 1 / 2;
+  }
+
+  .art7 {
+    padding: 20px;
+    background-color: rgb(200, 20, 20);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.75);
+    border-radius: 20px;
+    margin-left: 125px;
+  }
+
+  .art8 {
+    padding: 20px;
+    grid-column: 2 / 3;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.75);
+    border-radius: 20px;
+  }
+
+  .art9 {
+    padding: 30px;
+    grid-column: 1 / 3;
+    background-color: rgb(200, 20, 20);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.75);
+    border-radius: 20px;
+    margin-left: 125px;
+    margin-right: 125px;
+  }
+
+  .art10 {
+    margin-right: 125px;
+    padding: 20px;
+    grid-column: 2 / 3;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.75);
+    border-radius: 20px;
+  }
+  
+  .art11 {
+    display: flex;
+    margin-left: 125px;
+    margin-right: 125px;
+    padding: 20px;
+    grid-column: 1 / 4;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.75);
+    border-radius: 20px;
+  }
+  
+  .art12 {
+    text-align: center;
+    margin-left: 125px;
+    margin-right: 125px;
+    padding: 20px;
+    grid-column: 1 / 4;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.75);
+    border-radius: 20px;
+  }
+  
+  .art13 {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    grid-column: 1 / 4;
+    background-color: rgb(200, 20, 20);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.75);
+    border-radius: 20px;
+  }
+
+  .art14{
+    padding: 30px;
+    grid-column: 1 / 4;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.75);
+    border-radius: 20px;
+    margin-left: 125px;
+    margin-right: 125px;
+  }
+
+  .art15 {
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.75);
+    border-radius: 20px;
+    margin-left: 125px;
+  }
+
+  .art16 {
+    margin-right: 125px;
+  }
+
+  .art17{
+    text-align: center;
+    justify-content: center;
+    margin-left: 125px;
+    margin-right: 125px;
+    padding: 20px;
+    grid-column: 1 / 4;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.75);
+    border-radius: 20px;
+  }
+
+  .art20 {
+    position: relative;
+  }
+  
+  .art21 {
+    position: relative;
+  }
+
+  .art22 {
+    text-align: left;
+    padding: 10px;
+    background-color: rgb(200, 20, 20);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.75);
+    border-radius: 20px;
+  }
+
+
+
+  .art2 > h2 {
+    font-family: "arial";
+    font-size: 30px;
+    text-align: left;
+    margin-top: -3px;
+    margin-left: 20px;
+    padding-bottom: 0px;
+    color: rgb(255, 255, 255);
+    text-shadow: -4px 4px 5px rgba(0, 0, 0, 0.9);
+  }
+  .art2 > a > img {
+    display: flex;
+    margin: 15px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.9);
+  }
+  .art2 > a > img:hover {
+    -webkit-transform: scale(1.05);
+    transform: scale(1.05);
+    transition: transform .7s;
+  }
+
+  .art3 > h2 {
+    font-family: "arial";
+    font-size: 30px;
+    text-align: left;
+    margin-top: -10px;
+    margin-left: 20px;
+    padding-bottom: 3px;
+    color: rgb(255, 255, 255);
+    text-shadow: -4px 4px 5px rgba(0, 0, 0, 0.9);
+  }
+  .art3 > a {
+    margin: 15px;
+  }
+  .art3 > a > img {
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.9);
+  }
+  .art3 > a > img:hover {
+    -webkit-transform: scale(1.15);
+    transform: scale(1.15);
+    transition: transform .7s;
+  }
+
+  .art4 > a {
+    margin-inline: 15px;
+    text-decoration: none;
+  }
+  .art4 > a > img {
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.9);
+  }
+  .art4 > img {
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.9);
+  }
+  .art4 > a > img:hover {
+    -webkit-transform: scale(1.15);
+    transform: scale(1.15);
+    transition: transform .7s;
+  }
+  .art4 > a > h3 {
+    font-size: 25px;
+    font-family: "arial";
+    text-align: center;
+    color: rgb(255, 255, 255);
+    text-shadow: 0px 4px 5px rgba(0, 0, 0, 0.9);
+    margin-bottom: -5px;
+  }
+
+  .art5 > h2 {
+    font-family: "arial";
+    font-size: 30px;
+    text-align: left;
+    margin: 20px;
+    color: rgb(255, 255, 255);
+    text-shadow: -4px 4px 5px rgba(0, 0, 0, 0.9);
+  }
+
+  .art6 > img {
+    border-radius: 20px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.9);
+  }
+
+  .art7 > h2 {
+    font-family: "arial";
+    font-size: 30px;
+    text-align: left;
+    margin-top: -3px;
+    margin-bottom: -3px;
+    margin-left: 20px;
+    color: rgb(255, 255, 255);
+    text-shadow: -4px 4px 5px rgba(0, 0, 0, 0.9);
+  }
+
+  .art8 > table {
+    border-radius:35px;
+    font-family: "arial";
+    background-color:rgb(255, 255, 255);
+    border: 3px solid #000;
+    border-collapse: collapse;
+    margin-top:10px;
+  }
+  .art8 > table td {
+    padding:10px;
+    border: 3px solid #000;
+  }
+  .art8 table a{
+    color: rgb(200, 20, 20);
+    font-size: 20px;
+  }
+  .art8 table a:hover{
+    color: rgb(245, 46, 46);
+  }
+
+
+  .art9 > h2 {
+    font-family: "arial";
+    font-size: 30px;
+    text-align: left;
+    margin-top: -10px;
+    margin-left: 20px;
+    padding-bottom: 3px;
+    color: rgb(255, 255, 255);
+    text-shadow: -4px 4px 5px rgba(0, 0, 0, 0.9);
+  }
+  .art9 > a {
+    margin: 15px;
+  }
+  .art9 > a > img {
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.9);
+  }
+  .art9 > a > img:hover {
+    -webkit-transform: scale(1.15);
+    transform: scale(1.15);
+    transition: transform .7s;
+  }
+
+  .art10 > table {
+    border-radius:35px;
+    font-family: "arial";
+    background-color:rgb(255, 255, 255);
+    border: 3px solid #000;
+    border-collapse: collapse;
+  }
+  .art10 > table td {
+    padding:10px;
+    border: 3px solid #000;
+  }
+
+  .art11 h3 {
+    margin:30px;
+    font-family: "arial";
+    font-size: 30px;
+    text-align: left;
+    color: rgb(0, 0, 0);
+    text-shadow: -1px 1px 10px rgba(0, 0, 0, 0.5);
+  }
+  .art11 a {
+    text-decoration: none;
+  }
+  .art11 a h3:hover {
+    -webkit-transform: scale(1.02);
+    transform: scale(1.02);
+    transition: transform .7s;
+  }
+  .art11 p{
+    margin:30px;
+    font-family: "arial";
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    text-shadow: -1px 1px 10px rgba(0, 0, 0, 0.5);
+  }
+  .art11 > a > img {
+    margin: 15px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.9);
+  }
+  .art11 > a > img:hover {
+    -webkit-transform: scale(1.15);
+    transform: scale(1.15);
+    transition: transform .7s;
+  }
+
+  .art12 p{
+    text-align: justify;
+    font-family: "arial";
+    margin-left: 15px;
+    margin-right: 15px;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+  }
+  .art12 h2{
+    text-align:left;
+    margin-left: 15px;
+    font-family: "arial";
+    color: rgb(0, 0, 0);
+    text-shadow: -1px 1px 10px rgba(0, 0, 0, 0.5);
+    font-size: 25px;
+  }
+  .art12 img {
+    margin: 15px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.9);
+  }
+  .art12 i{
+    font-size: 20px;
+    color:rgb(0, 0, 0);
+    text-shadow: -2px 2px 5px rgba(0, 0, 0, 0.9);
+  }
+
+  .art13 form {
+    margin: 20px;
+    margin-right: 100px;
+    margin-left: 100px;
+    background-color: rgb(255, 255, 255);
+    padding: 40px;
+    border-radius: 25px;
+  }
+  .art13 form button{
+    font-family: arial;
+    padding: 5px;
+    padding-right: 10px;
+    padding-left: 10px;
+    font-size: 20px;
+  }
+  .art14 h3 {
+    margin-top: -7px;
+    font-size: 25px;
+    font-family: "arial";
+    color:rgb(0, 0, 0);
+    text-shadow: -1px 1px 10px rgba(0, 0, 0, 0.5);;
+  }
+  .art14 p{
+    font-family: "arial";
+    font-size: 20px;
+    color:rgb(0, 0, 0);
+    text-shadow: -1px 1px 10px rgba(0, 0, 0, 0.5);;
+    text-align: justify;
+    padding-left: 370px;
+    padding-top: 20px;
+  }
+  .art14 .socio{
+    color:rgb(0, 0, 0);
+    font-weight: bold;
+    font-size:21px;
+  }
+  .art14 > img{
+    float:left;
+    width: 350px;
+    height: 300px;
+    border-radius: 20px 20px 20px 20px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.9);
+  }
+
+  .art15 p{
+    text-align: justify;
+    margin:30px;
+    font-family: "arial";
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+  }
+  
+  .art16 > img {
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.9);
+  }
+
+  .art17 p {
+    text-align: justify;
+    font-family: "arial";
+    margin-left: 15px;
+    margin-right: 15px;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+  }
+  .art17 h2 {
+    margin-left: 15px;
+    font-family: "arial";
+    color: rgb(0, 0, 0);
+    text-shadow: -1px 1px 10px rgba(0, 0, 0, 0.5);
+    font-size: 25px;
+    text-align:center ;
+    font-size: 30px;
+  }
+  .art17 > img {
+    text-align: center;
+  }
+  .art17 > .registro {
+    border-radius: 20px;
+    background-color: rgb(200, 20, 20);
+    align-items: center;
+    width: 400px;
+    margin-left: 40%;
+    margin-right: 40%;
+  }
+  
+  .registro input[type=file] {
+    font-family: arial;
+    margin-top: 15px;
+    margin-left: 10px;
+    font-size: 15px;
+    margin-bottom: 5px;
+  }
+
+  .art20 img{
+    border-radius: 25px 25px 25px 25px;
+    object-fit: cover;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+  }
+  .art21 img{
+    border-radius: 25px 25px 25px 25px;
+    object-fit: cover;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+  }
+  .art22 > h2 {
+    font-family: "arial";
+    font-size: 30px;
+    text-align: left;
+    margin: 20px;
+    color: rgb(255, 255, 255);
+    text-shadow: -4px 4px 5px rgba(0, 0, 0, 0.9);
+  }
+  .info {
+    display: none;
+    position: absolute;
+    bottom: 0;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 25px 25px 25px 25px;
+    width:100%;
+    color: #FFF;
+    text-align:center;
+    height:100%;
+   }
+  .info h3 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin: -50px 0 0 -85px;
+    font-size: 40px;
+    font-family: Arial;
+  }
+  .info p b {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin: 0px 0 0 -200px;
+    font-size: 30px;
+    font-family: Arial;
+  }
+  .art20:hover .info {
+    display: block;
+  }
+  .art21:hover .info {
+    display: block;
+  }
+
+  .tamaniopeli {
+    width:175px;
+    height:250px;
+  }
+  .tamaniopeli2 {
+    width:420px;
+    height:600px;
+  }
+  .tamaniopeli3 {
+    width:100px;
+    height:142px;
+  }
+  .cuadrado500 {
+    width:500px;
+    height:500px;
+  }
+  .tamaniovid {
+    width:900px;
+    height:550px;
+    border-radius: 20px;
+  }
+  .art4 .tamaniouser {
+    width:200px;
+    height:200px;
+    border-radius: 100px;
+  }
+  .tamaniouser2 {
+    width:350px;
+    height:350px;
+    border-radius: 100px;
+  }
+  
+
+  .but {
+    grid-column: 1 / 4;
+    text-align:center;
+
+  }
+  .button {
+    justify-content: center;
+    background-color: #fff025;
+    border: none;
+    color: black;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    border-radius: 8px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 2, 0.9);
+  }
+  .button2 {
+    font-family:arial;
+    justify-content: center;
+    background-color: #ffffff;
+    color: black;
+    border-color: rgb(129, 129, 129);
+    padding: 2px;
+    padding-left: 3px;
+    padding-right: 3px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    border-radius: 2px;
+    box-shadow: 0px 1px 10px rgba(0, 0, 2, 0.9);
+  }
+  .button2:active {
+    background-color: #c5c5c5;
+  }
+  .disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+
+/*__________SLIDER (art1)__________*/
+  #slider-wrapper {
+    width: 700px;
+    height: 466px;
+    position: relative;
+    margin-bottom: 0px;
+    overflow: hidden;
+    box-shadow: 0px -12px 20px rgba(0, 0, 0, 0.5);
+  }
+  
+  #s1, #s2, #s3, #s4 {
+    padding: 6px;
+    background: rgb(255, 255, 255);
+    position: absolute;
+    left: 50%;
+    bottom: 25px;
+    border-radius: 20px;
+    opacity: 0.3;
+    cursor: pointer;
+    z-index: 999;
+    width: 5px;
+    height: 5px;
+  }
+  
+  #s1 {
+    margin-left: -48px;
+  }
+  
+  #s2 {
+    margin-left: -16px;
+  }
+  
+  #s3 {
+    margin-left: 16px;
+  }
+  
+  #s4 {
+    margin-left: 48px;
+  }
+  
+  #s1:hover,
+  #s2:hover,
+  #s3:hover,
+  #s4:hover {
+    opacity: .50;
+  }
+  
+  .inner-wrapper {
+    width: 700px;
+    height: 466px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-bottom: 0px;
+    overflow: hidden;
+  }
+  
+  .control {
+    display: none;
+  }
+  
+  #Slide1:checked ~ .overflow-wrapper {
+    margin-left: 0%;
+  }
+  
+  #Slide2:checked ~ .overflow-wrapper {
+    margin-left: -100%;
+  }
+  
+  #Slide3:checked ~ .overflow-wrapper {
+    margin-left: -200%;
+  }
+  
+  #Slide4:checked ~ .overflow-wrapper {
+    margin-left: -300%;
+  }
+  
+  #Slide1:checked + #s1,
+  #Slide2:checked + #s2,
+  #Slide3:checked + #s3,
+  #Slide4:checked + #s4 {
+    opacity: 1;
+  }
+  
+  .overflow-wrapper {
+    width: 400%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow-y: hidden;
+    z-index: 1;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .slide img {
+    float: left;
+    width: 700px;
+    height: 466px;
+    border-radius: 10px;
+  }
+  
+  .shadow {
+    display: none;
+    position: absolute;
+    background: rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    width:100%;
+    height:100%;
+   }
+
+  .slide:hover .shadow {
+    display: block;
+  }
+
+
+
+  .refistro > h2 {
+    font-family: "arial";
+    font-size: 30px;
+    text-align: center;
+    margin-top: -10px;
+    margin-left: 20px;
+    padding-bottom: 3px;
+    color: rgb(255, 255, 255);
+    text-shadow: -4px 4px 5px rgba(0, 0, 0, 0.9);
+  }
+  .forbulario {
+    font-size:20px;
+    font-weight:bold ;
+    color: rgb(255, 255, 255);
+    text-shadow: -4px 4px 5px rgba(0, 0, 0, 0.9);
+    padding: 10px;
+  }
+  .refistro > h3 {
+    font-family: "arial";
+    font-size: 30px;
+    text-align: center;
+    margin-top: -10px;
+    margin-left: 20px;
+    padding-bottom: 3px;
+    color: rgb(255, 255, 255);
+    text-shadow: -4px 4px 5px rgba(0, 0, 0, 0.9);
+  }
+  .formulario {
+    display: inline-block;
+    text-align: center;
+  }
+  .formulario label {
+    font-family: arial;
+    font-size:20px;
+    font-weight:bold ;
+    color: rgb(255, 255, 255);
+    text-shadow: -4px 4px 5px rgba(0, 0, 0, 0.9);
+    padding: 10px;
+  }
+  .formulario .formbuttons {
+    padding-top: 15px;
+  }
+  .formulario button[type=submit] {
+    font-family: arial;
+    margin-right: 15px;
+    font-size: 15px;
+  }
+  .formulario .buttonform a {
+    font-family: arial;
+    text-decoration: none;
+    color: inherit;
+    font-size: 15px;
+  }
+  .registro > h2 {
+    font-family: "arial";
+    font-size: 30px;
+    text-align: center;
+    margin-top: -10px;
+    margin-left: 20px;
+    padding-bottom: 3px;
+    color: rgb(255, 255, 255);
+    text-shadow: -4px 4px 5px rgba(0, 0, 0, 0.9);
+  }
+  .registro label {
+    font-family: arial;
+    font-size:20px;
+    font-weight:bold ;
+    color: rgb(255, 255, 255);
+    text-shadow: -4px 4px 5px rgba(0, 0, 0, 0.9);
+    padding: 10px;
+  }
+  .registro .formcampos {
+    display: flex;
+    flex-flow: wrap;
+   
+    width: 400px;
+    align-items: center;
+  }
+  .registro .formcampos input {
+  width: 90%;
+  height: 30px;
+  margin: 0.5rem;
+  }
+  .registro button[type=submit] {
+    align-content: center;
+    font-family: arial;
+    margin-top: 25px;
+    margin-left: 120px;
+    font-size: 15px;
+  }
+/*______FELICIDADES, HAS LLEGADO A LAS 1000 LÍNEAS DE CSS______*/
